@@ -43,7 +43,7 @@
     "httpsnippet": "^1.19.1",
     "i18next": "^25.4.2",
     "jotai": "^2.14.0",
-    "next": "15.5.2",
+    "next": "15.5.9",
     "next-i18next": "^15.4.2",
     "next-intl": "^4.3.6",
     "nextjs-toploader": "^3.9.17",
